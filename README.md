@@ -1,40 +1,113 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
+# fxControl
 
-## Getting Started
+**fxControl** is a lightweight, modern control panel for **FXServer (FiveM)** focused on live console interaction, developer ergonomics, and framework-aware tooling.
 
-First, run the development server:
+It is designed to **complement existing tools like txAdmin**, not replace them.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+fxControl provides a fast, clean web interface for interacting with your server’s console, issuing commands, and monitoring output in real time — built with **Next.js**, **Tailwind CSS**, and **Socket.IO**.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `pages/index.js`. The page auto-updates as you edit the file.
+## ✨ What is fxControl?
 
-[API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.js`.
+fxControl is a web-based panel that allows server owners and developers to:
 
-The `pages/api` directory is mapped to `/api/*`. Files in this directory are treated as [API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) instead of React pages.
+- View the FXServer console live (no refresh required)
+- Send commands directly to the server
+- Interact with the server during development or operations
+- Lay the groundwork for framework-aware server management
 
-This project uses [`next/font`](https://nextjs.org/docs/pages/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+It is especially useful for:
+- Developers
+- Script authors
+- Advanced server operators
+- Multi-panel setups where txAdmin is already in use
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## 🚀 Features
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn-pages-router) - an interactive Next.js tutorial.
+### Live Console
+- Real-time FXServer console output
+- ANSI-aware terminal rendering (xterm)
+- Automatic backlog sync on connect
+- No page refresh required
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Console UX
+- Smart auto-scroll (pauses when scrolling up)
+- Pause / resume console output
+- Copy console output (selection or recent history)
+- Clear console view
+- Jump to bottom & manual sync
 
-## Deploy on Vercel
+### Command Execution
+- Interactive command input
+- Commands sent directly to FXServer via stdin
+- Local command echo (`> command`) for clarity
+- Works when FXServer is started by fxControl
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Modern Stack
+- Next.js
+- Tailwind CSS
+- Socket.IO
+- Node.js runtime controller
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/pages/building-your-application/deploying) for more details.
+---
+
+## 🧠 Philosophy
+
+fxControl is built with these principles in mind:
+
+- **Simple by default**
+- **Fast feedback loops**
+- **Plays nicely with txAdmin**
+- **No unnecessary abstraction**
+- **Built for expansion**
+
+Future versions will introduce attach-mode operation, framework detection (QBCore / ESX), resource insights, and authentication — while keeping the core experience clean and responsive.
+
+---
+
+## ⚠️ Beta Status
+
+fxControl is currently in **beta**.
+
+- No authentication (local / trusted environments only)
+- Single-server focus
+- APIs and internals may change
+
+Do **not** expose fxControl publicly without proper security measures.
+
+---
+
+## 📌 Versioning
+
+- **v0.0.1-beta** — Initial public beta (live console)
+- **v0.0.2-beta** — Console UX upgrades + command input
+- **v0.0.3-beta (planned)** — Attach mode, txAdmin coexistence
+
+---
+
+## 🛠️ Not a Replacement for txAdmin
+
+fxControl is **not intended to replace txAdmin**.
+
+txAdmin remains the best tool for:
+- Server deployment
+- Scheduling
+- Player management
+- Whitelisting
+- Automation
+
+fxControl focuses on:
+- Live console experience
+- Developer interaction
+- Framework-aware tooling (future)
+
+They are strongest **together**.
+
+---
+
+## 📄 License
+
+MIT (or your preferred license)
